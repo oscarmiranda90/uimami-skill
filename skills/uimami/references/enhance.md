@@ -13,7 +13,7 @@ Preserve working behavior, navigation, data, accessibility and the approved visu
 
 ## Execution Steps
 1. Capture the current behavior and state the main friction in terms of the user's task. Define one observable success condition.
-2. For supplied anchors call `get_screen({ref_id, compact: true})` once per ID and inspect full_url. For discovery follow [Uimami research](search.md). Inspect images and consider both strengths and tradeoffs.
+2. For supplied anchors call `get_screen({ref_id, compact: true, image: "full"})` once per ID and inspect the inline image. For discovery follow [Uimami research](search.md). Inspect images and consider both strengths and tradeoffs.
 3. Follow [transfer](transfer.md). Map the useful patterns to existing tokens and components. Implement authorized improvements and exercise the original task again.
 4. Compare before and after at representative sizes and states. Repair regressions introduced by the change. Report unavailable checks.
 

@@ -13,4 +13,4 @@
 
 Check the tools and input schemas already advertised by the connected server. For a new multi-screen brief, use `research_design` once instead of repeated searches. Send a generic brief, screen names and relevant profile settings only. For two to six known references use `compare_screens`. If unavailable use ordinary search and individual lookups. Preserve the difference between exact matches and analogous tasks.
 
-When supported request `image: "thumb"` for candidates and `image: "full"` for the chosen `get_screen`. Match each image to the Ref ID through its content index. Use the URL if no image arrived. Never claim visual inspection from metadata alone.
+When supported request `image: "thumb"` for candidates and `image: "full"` for the chosen `get_screen`. Match each image to the Ref ID through its content index. Use a returned full_url only if accessible. Trial accounts can review thumbnails in account history. Do not construct URLs from IDs. Never claim visual inspection from metadata alone.

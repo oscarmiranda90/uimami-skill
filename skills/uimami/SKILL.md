@@ -37,7 +37,7 @@ Load only the selected workflow and its relevant references. Never invoke anothe
 | New app without direction | [Fresh Start](references/freshstart.md) |
 
 ## Execution Steps
-1. For a direct reference, extract the ID from the link and call `get_screen({ref_id, compact: true})` once per unique ID. Use the returned full_url. If ambiguous, request the full UUID. For an unknown ID, ask for the corrected link. Never silently substitute another design.
+1. For a direct reference, extract the ID from the link and call `get_screen({ref_id, compact: true, image: "full"})` once per unique ID. Inspect the inline image. Link only a returned gallery_url, otherwise cite the Ref ID. Use account history for trial previews. If ambiguous, request the full UUID. For an unknown ID, ask for the corrected link. Never silently substitute another design.
 2. For discovery, follow [search](references/search.md). Reuse search cards and inspected images. Skip duplicate lookups. Ask for a full detail only when siblings or similar screens are needed.
 3. A pasted ID alone gets a short analysis and possible uses. Stop after research for inspiration. For design or implementation follow [transfer](references/transfer.md) and reuse the [surface profile](references/design-profiles.md). Only implement when requested.
 4. If disconnected, use the [connection guide](README.md). Ask the user to sign in through their client. Never request secrets. Wait for sign-in before continuing. For unavailable media ask for a screenshot if needed. Never invent a result.
