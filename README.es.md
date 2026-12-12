@@ -2,32 +2,26 @@
 
 [English](README.md) · [Uimami](https://uimami.com/) · [Guía de instalación](https://uimami.com/#/mcp)
 
-El MCP de Uimami busca pantallas reales. Las cuatro skills ayudan a tu agente a elegir qué tomar de esas referencias y cómo adaptarlo a tu proyecto.
+El MCP de Uimami busca pantallas reales. El skill de Uimami ayuda a tu agente a elegir qué tomar de esas referencias y cómo adaptarlo a tu proyecto.
 
 ## Empieza en tu proyecto
 
-En la portada de Uimami, pulsa **Usar con agente**. Pega el texto en el chat del agente que tiene abierto tu proyecto. También puedes copiar este prompt.
-
-> Revisa https://github.com/oscarmiranda90/uimami-skill e instala sus 4 skills en este proyecto sin sobrescribir archivos. Conecta el MCP https://mcp.uimami.com/mcp, guíame para iniciar sesión en el navegador y abre um_4109e342.
-
-Completa el acceso en tu navegador. La primera vez necesitas una invitación o un código VIP. Mantén tus credenciales y códigos de transferencia fuera del chat. Reinicia el cliente después de instalar las skills. Al abrir `um_4109e342` deberías ver una portada oscura de recetas con un buscador.
-
-## Instala desde la terminal
+Ejecuta este comando en la raíz del proyecto. Elige tu agente y el alcance del proyecto, revisa los cambios y reinicia el agente.
 
 ```sh
-npx skills add oscarmiranda90/uimami-skill --skill '*' --copy
+npx skills@latest add oscarmiranda90/uimami-skill --skill uimami --copy
 ```
 
-Elige tu agente y el alcance del proyecto. El comando instala las skills. Para conectar y autorizar el MCP, consulta la [configuración por cliente](setup.md). También puedes leer la [guía completa](skills/uimami-usage/README.md).
+[Conecta el MCP](setup.md) e inicia sesión en el navegador. Las cuentas nuevas tienen cinco consultas gratis a la biblioteca. Pide al agente que verifique tu saldo con `get_credits` sin gastar consultas. Mantén las credenciales y los códigos de transferencia fuera del chat. Consulta la [guía completa](skills/uimami/README.md).
 
 ## Elige una tarea
 
 | Objetivo | Claude Code | Codex | Ejemplo |
 | --- | --- | --- | --- |
-| Elegir una dirección | `/freshstart` | `$freshstart` | Compara apps de recetas para estudiantes y recomienda un perfil antes de escribir código. |
-| Mejorar una pantalla | `/enhance` | `$enhance` | Mejora el buscador con mi paleta y mis componentes. Prueba categorías largas. |
-| Pedir una crítica | `/roast` | `$roast` | ¿Qué dificulta guardar la receta? Ordena los problemas por impacto sin modificar archivos. |
-| Adaptar una referencia | `/uimami-usage` | `$uimami-usage` | Adapta la jerarquía de búsqueda de um_4109e342 a mi portada y conserva mi navegación. |
+| Elegir una dirección | `/uimami freshstart` | `$uimami freshstart` | Compara apps de recetas para estudiantes y recomienda un perfil antes de escribir código. |
+| Mejorar una pantalla | `/uimami enhance` | `$uimami enhance` | Mejora el buscador con mi paleta y mis componentes. Prueba categorías largas. |
+| Pedir una crítica | `/uimami roast` | `$uimami roast` | ¿Qué dificulta guardar la receta? Ordena los problemas por impacto sin modificar archivos. |
+| Adaptar una referencia | `/uimami` | `$uimami` | Adapta la jerarquía de búsqueda de um_4109e342 a mi portada y conserva mi navegación. |
 
 En otros clientes, escribe «Usa Uimami Enhance en mi buscador». Indica la ruta o adjunta una captura si hay varias pantallas posibles.
 
@@ -39,4 +33,4 @@ Cuando autorizas guardar la dirección, el agente puede reutilizarla en `.agents
 
 ## Créditos
 
-La descarga incluye [emil-design-eng de Emil Kowalski](https://github.com/emilkowalski/skills) y selecciones de [Impeccable de Paul Bakaus](https://github.com/pbakaus/impeccable) y [TasteSkill de Leonxlnx](https://github.com/Leonxlnx/taste-skill), junto con sus licencias y avisos.
+El skill incluye [emil-design-eng de Emil Kowalski](https://github.com/emilkowalski/skills) y selecciones de [Impeccable de Paul Bakaus](https://github.com/pbakaus/impeccable) y [TasteSkill de Leonxlnx](https://github.com/Leonxlnx/taste-skill), junto con sus licencias y avisos.
