@@ -12,7 +12,7 @@ Run this from the project root. Choose your agent and project scope, review chan
 npx skills@latest add oscarmiranda90/uimami-skill --skill uimami --copy
 ```
 
-[Connect the MCP server](setup.md) and sign in through your browser. New accounts get five free library calls. Ask the agent to check `get_credits` for free. Keep credentials and transfer codes out of chat. See the [full skill guide](skills/uimami/README.md).
+[Connect the MCP server](setup.md) and sign in through your browser. Season 01 includes 100 free library calls per month, up to 25 per day. Ask the agent to check `get_credits` for free. Keep credentials and transfer codes out of chat. See the [full skill guide](skills/uimami/README.md).
 
 ## Try a task
 

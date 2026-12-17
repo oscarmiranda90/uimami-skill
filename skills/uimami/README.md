@@ -19,7 +19,7 @@ npx skills@latest add oscarmiranda90/uimami-skill --skill uimami --copy
 
 ## Connect your account
 
-New accounts get five successful MCP library calls without an invitation. A membership code unlocks full access. Open the browser from your MCP client, enter your email, confirm the link, and approve the named client. If you opened the link on another device, enter the transfer code in the original browser. Existing accounts use their email. Keep credentials out of the project and chat.
+Season 01 includes 100 successful MCP library calls per month without an invitation, up to 25 daily. Free accounts can search all 996 screens and open 20 distinct full views daily, up to 100 monthly across web and MCP. A membership code unlocks full access. Open the browser from your MCP client, enter your email, confirm the link, and approve the named client. If you opened the link on another device, enter the transfer code in the original browser. Existing accounts use their email. Keep credentials out of the project and chat.
 
 Check the connection by asking the agent to use Uimami `get_credits`. This check is free. See your [history](https://uimami.com/account) for usage and returned screens. If the tool is missing, check the server URL and restart the client. For an expired session, reconnect from the client. If a command is unavailable, check the skill folder or mention Uimami and the task directly.
 
