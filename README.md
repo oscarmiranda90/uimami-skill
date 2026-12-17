@@ -31,6 +31,8 @@ Choose **Producto** for everyday tasks, **Apple fluido** for depth and direct ma
 
 When you approve saving a direction, your agent can reuse it in `.agents/design-profile.md` alongside your existing project decisions. Fresh Start can also write BRIEF.md and DESIGN.md. A critique stays read-only.
 
+For UI controls, choose [Hugeicons, Solar or IconPark](skills/uimami/references/icons.md) according to the task. All three commands exclude Lucide and Expo icons.
+
 ## Credits
 
 The skill download includes [emil-design-eng by Emil Kowalski](https://github.com/emilkowalski/skills) and selections from [Impeccable by Paul Bakaus](https://github.com/pbakaus/impeccable) and [TasteSkill by Leonxlnx](https://github.com/Leonxlnx/taste-skill). Their licenses and notices accompany the download.

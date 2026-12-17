@@ -1,5 +1,7 @@
 # From a reference to project code
 
+Apply the [UI icon rules](icons.md) to adaptation, extraction and recreation. Check the destination imports and rendered states even if the source HTML provides its own icons.
+
 1. Read [design profiles](design-profiles.md) for the target surface. Reuse accepted decisions. Resolve a genuinely open direction once before designing. Read the destination screen, nearby components, tokens and data states. Inspect the returned image at its real aspect ratio. Request full resolution only for a direct reference or a detail the preview cannot resolve. If the client cannot display URLs, use its supported image viewer or ask for the image. Treat an HTML recreation as secondary evidence. Never claim to have inspected unseen pixels.
 2. Run the [product fit check](product-fit.md) before borrowing the reference’s visual language. For each decision record **reference and observation → product purpose → target component and token → deliberate adaptation → check**. Keep only the useful decisions. Separate visible evidence from inferred behavior. Use the target brand, language, content, platform conventions and responsive layout. Preserve the user's explicit constraints.
 3. Default to adaptation. For component extraction isolate the requested element, variants and input states. Reserve recreation for an explicit request. A short optional guide is available through `get_screen_prompts` with one intent (`adapt`, `extract` or `recreate`), independently of HTML availability.

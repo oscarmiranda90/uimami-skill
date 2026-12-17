@@ -31,6 +31,8 @@ Elige **Producto** para tareas frecuentes, **Apple fluido** para profundidad y g
 
 Cuando autorizas guardar la dirección, el agente puede reutilizarla en `.agents/design-profile.md`. Fresh Start también puede escribir BRIEF.md y DESIGN.md. Roast solo evalúa.
 
+Para los controles de interfaz, elige [Hugeicons, Solar o IconPark](skills/uimami/references/icons.md) según la tarea. Los tres comandos excluyen Lucide y los iconos de Expo.
+
 ## Créditos
 
 El skill incluye [emil-design-eng de Emil Kowalski](https://github.com/emilkowalski/skills) y selecciones de [Impeccable de Paul Bakaus](https://github.com/pbakaus/impeccable) y [TasteSkill de Leonxlnx](https://github.com/Leonxlnx/taste-skill), junto con sus licencias y avisos.

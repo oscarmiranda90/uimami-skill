@@ -1,5 +1,7 @@
 # Enhance
 
+Check the [UI icon family](icons.md) behind the existing controls. Reuse an approved family or replace incompatible icons in scope when authorized. Preserve the actions and accessible names.
+
 Use for targeted improvements to an existing screen, flow or component. Keep the original request, supplied image and reference IDs.
 
 ## Hard Rules

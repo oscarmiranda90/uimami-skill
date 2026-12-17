@@ -21,6 +21,8 @@ npx skills@latest add oscarmiranda90/uimami-skill --skill uimami --copy
 
 Season 01 includes 100 successful MCP library calls per month without an invitation, up to 25 daily. Free accounts can search all 996 screens and open 20 distinct full views daily, up to 100 monthly across web and MCP. A membership code unlocks full access. Open the browser from your MCP client, enter your email, confirm the link, and approve the named client. If you opened the link on another device, enter the transfer code in the original browser. Existing accounts use their email. Keep credentials out of the project and chat.
 
+Free accounts also have 120 additional screen previews per day. Members and promotional trials share 1,500 successful calls per UTC calendar month across agents. Check daily_remaining, view balances, resets_at and trial_ends_at when relevant. Asset calls use credits without consuming screen views.
+
 Check the connection by asking the agent to use Uimami `get_credits`. This check is free. See your [history](https://uimami.com/account) for usage and returned screens. If the tool is missing, check the server URL and restart the client. For an expired session, reconnect from the client. If a command is unavailable, check the skill folder or mention Uimami and the task directly.
 
 ## Choose a task
@@ -33,6 +35,10 @@ Check the connection by asking the agent to use Uimami `get_credits`. This check
 | Adapt a selected reference | `$uimami Adapt um_4109e342 to my Home screen. Keep my palette.` | `/uimami Adapt um_4109e342 to my Home screen. Keep my palette.` |
 
 For other clients, mention Uimami Fresh Start, Enhance or Roast in a normal message. If asked only for ideas, the skill stays read-only. You can mix decisions, for example “Use the hierarchy from A, search from B and the ingredient rows from C.” Include the feature and platform if the project does not already identify them.
+
+## UI icons
+
+Choose one of [Hugeicons, Solar or IconPark](references/icons.md) for the controls on each surface. This applies to every profile and command, including Expo projects. Lucide and Expo icons are excluded.
 
 ## Design profiles and credits
 

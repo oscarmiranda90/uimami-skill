@@ -1,5 +1,7 @@
 # Design profiles · catalog 1.4
 
+All profiles use the [UI icon rules](icons.md), including Apple fluido and native Expo projects. A profile, an earlier choice or a specialist example cannot expand the allowed families.
+
 ## Decide once per surface
 
 Read the brief, audience, platform, task frequency, existing UI and relevant AGENTS.md, PRODUCT.md, BRIEF.md, DESIGN.md and .agents/design-profile.md. Find the most specific accepted record for this surface. A marketing page and its signed-in workspace can differ. Resolve each independently, grouping open choices in one question.

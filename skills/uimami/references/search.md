@@ -2,7 +2,7 @@
 
 ## Icons and other visual assets
 
-For icon inspiration start with `search_icons({query, image: "thumb", limit: 6})`. For other visual material use `search_assets` with a category, family or style; use `list_asset_categories` only to resolve unknown labels. Keep the query generic and short. These tools read the curated asset library, independently of interface search, and consume the same allowance. Asset IDs start with `ua_`; inspect a selected item with `get_asset({ref_id, image: "full"})`. Never send an asset ID to `get_screen`, invent component code or infer a reuse license from its presence. Inspect the pixels and borrow only the requested visual ideas within the product's icon conventions.
+For icon inspiration start with `search_icons({query, image: "thumb", limit: 6})`. For other visual material use `search_assets` with a category, family or style; use `list_asset_categories` only to resolve unknown labels. Keep the query generic and short. These tools read the curated asset library, independently of interface search, and consume the same allowance. Asset IDs start with `ua_`; inspect a selected item with `get_asset({ref_id, image: "full"})`. Never send an asset ID to `get_screen`, invent component code or infer a reuse license from its presence. Use the pixels for inspiration. Choose implementation assets under the [UI icon rules](icons.md). Search results never expand the allowed families.
 
 ## Clients with visual research tools
 

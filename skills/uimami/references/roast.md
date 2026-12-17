@@ -1,5 +1,7 @@
 # Roast
 
+Review [UI icons](icons.md) without edits. Flag verified violations and recommend one suitable family. If only a screenshot is available, assess legibility and consistency and leave library attribution unverified.
+
 Critique the supplied interface in the context of its actual audience and primary task. Be candid, specific and kind. Critique the design, never the person.
 
 ## Hard Rules

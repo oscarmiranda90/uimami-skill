@@ -1,5 +1,7 @@
 # Fresh Start
 
+Choose the [UI icon family](icons.md) for the task. Give the reason alongside the visual direction and include the family in DESIGN.md when writing it.
+
 Use this path even in an existing project. Keep supplied Ref IDs as anchors. Preserve previous decisions and merge approved updates without replacing whole documents. A request for ideas alone never authorizes implementation.
 
 1. Inspect the prompt and project and read [design profiles](design-profiles.md) before asking anything. Reuse the accepted direction for the target surface. In one short batch ask only consequential unknowns, up to five. Establish the product and audience, platform, tone, appearance preference, and first user journey. Suggest sensible starting screens based on the task. Accept partial answers, an open-ended preference or a single screen. Never repeat known facts or ask for CSS values.
