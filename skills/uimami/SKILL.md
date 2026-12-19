@@ -1,11 +1,15 @@
 ---
 name: uimami
-description: "Trigger: Uimami, freshstart, enhance, roast, um_ screen IDs, ua_ asset IDs, UI or icon inspiration and adapting a reference."
+description: "Trigger: UIMAMI mobile UI reference MCP for Claude Code, Codex and Cursor, freshstart, enhance, roast, um_ screen IDs, ua_ asset IDs, UI or icon inspiration and adapting a reference."
 license: Proprietary
 metadata:
   author: Uimami
-  version: "3.3"
+  version: "3.4"
 ---
+
+## Mobile UI references
+
+UIMAMI is a mobile UI reference MCP for Claude Code, Codex and Cursor. The [free Alpha](https://uimami.com/en/pricing) includes 100 successful calls per month, up to 25 per day. Check the balance for free with `get_credits`. [Connect your agent and try one screen](https://uimami.com/en/docs/mcp#prueba).
 
 ## Activation Contract
 

@@ -1,6 +1,10 @@
-# Uimami for coding agents
+# UIMAMI · Mobile UI references for coding agents
 
-[Español](README.es.md) · [Uimami](https://uimami.com/) · [Setup guide](https://uimami.com/#/mcp)
+[Español](README.es.md) · [Website](https://uimami.com/en/) · [MCP setup](https://uimami.com/en/docs/mcp) · [Alpha pricing and limits](https://uimami.com/en/pricing)
+
+UIMAMI is a mobile UI reference MCP for Claude Code, Codex and Cursor. The free Alpha includes 100 successful MCP calls per month, up to 25 per day. Sign up with email. No card or invitation required.
+
+Try [one screen for one call](https://uimami.com/en/docs/mcp#prueba). Ask your agent to open `um_4109e342` and explain how the recipe search and category photos help two different kinds of visitors. Checking your balance with `get_credits` is free.
 
 Use real screens to decide how a feature should work in your project. Uimami’s MCP server finds references. Its single skill helps your agent turn those references into a design brief, a targeted improvement or a critique.
 
@@ -12,7 +16,7 @@ Run this from the project root. Choose your agent and project scope, review chan
 npx skills@latest add oscarmiranda90/uimami-skill --skill uimami --copy
 ```
 
-[Connect the MCP server](setup.md) and sign in through your browser. Season 01 includes 100 free library calls per month, up to 25 per day. Ask the agent to check `get_credits` for free. Keep credentials and transfer codes out of chat. See the [full skill guide](skills/uimami/README.md).
+[Connect the MCP server](setup.md) and sign in through your browser. Keep credentials and transfer codes out of chat. See the [full skill guide](skills/uimami/README.md).
 
 ## Try a task
 

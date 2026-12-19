@@ -2,6 +2,8 @@
 
 [English](README.md) · [Español](README.es.md)
 
+[First MCP lookup](https://uimami.com/en/docs/mcp#prueba) · [Free Alpha limits](https://uimami.com/en/pricing) · [Primera consulta](https://uimami.com/docs/mcp#prueba) · [Límites de la Alpha](https://uimami.com/pricing)
+
 Run in the project root. Choose your agent and project scope, then restart your client.
 
 Ejecuta el comando en la raíz del proyecto. Elige tu agente y el alcance del proyecto, luego reinicia el cliente.

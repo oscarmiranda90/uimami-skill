@@ -19,7 +19,7 @@ npx skills@latest add oscarmiranda90/uimami-skill --skill uimami --copy
 
 ## Connect your account
 
-Season 01 includes 100 successful MCP library calls per month without an invitation, up to 25 daily. Free accounts can search all 996 screens and open 20 distinct full views daily, up to 100 monthly across web and MCP. A membership code unlocks full access. Open the browser from your MCP client, enter your email, confirm the link, and approve the named client. If you opened the link on another device, enter the transfer code in the original browser. Existing accounts use their email. Keep credentials out of the project and chat.
+The [free UIMAMI Alpha](https://uimami.com/en/pricing) includes 100 successful MCP library calls per month, up to 25 per day. No card or invitation required. Free accounts can search the full current screen catalogue and open 20 distinct full screens daily, up to 100 monthly across web and MCP. [Connect Claude Code, Codex or Cursor](https://uimami.com/en/docs/mcp). Open the browser from your MCP client, enter your email, confirm the link, and approve the named client. If you opened the link on another device, enter the transfer code in the original browser. Existing accounts use their email. Keep credentials out of the project and chat.
 
 Free accounts also have 120 additional screen previews per day. Members and promotional trials share 1,500 successful calls per UTC calendar month across agents. Check daily_remaining, view balances, resets_at and trial_ends_at when relevant. Asset calls use credits without consuming screen views.
 

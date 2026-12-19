@@ -1,6 +1,10 @@
-# Uimami para agentes de programación
+# UIMAMI · Referencias de interfaces móviles para agentes
 
-[English](README.md) · [Uimami](https://uimami.com/) · [Guía de instalación](https://uimami.com/#/mcp)
+[English](README.md) · [Web](https://uimami.com/) · [Guía MCP](https://uimami.com/docs/mcp) · [Precios y límites de la Alpha](https://uimami.com/pricing)
+
+UIMAMI es un MCP de referencias de diseño móvil para Claude Code, Codex y Cursor. La Alpha gratuita incluye 100 llamadas MCP exitosas al mes, hasta 25 al día. Regístrate con tu correo, sin tarjeta ni invitación.
+
+Prueba [una pantalla por una llamada](https://uimami.com/docs/mcp#prueba). Pídele al agente que abra `um_4109e342` y explique para quién sirve el buscador de recetas y a quién ayudan las fotos de las categorías. Consultar el saldo con `get_credits` es gratis.
 
 El MCP de Uimami busca pantallas reales. El skill de Uimami ayuda a tu agente a elegir qué tomar de esas referencias y cómo adaptarlo a tu proyecto.
 
@@ -12,7 +16,7 @@ Ejecuta este comando en la raíz del proyecto. Elige tu agente y el alcance del 
 npx skills@latest add oscarmiranda90/uimami-skill --skill uimami --copy
 ```
 
-[Conecta el MCP](setup.md) e inicia sesión en el navegador. La Temporada 01 incluye 100 consultas gratis a la biblioteca al mes, hasta 25 al día. Pide al agente que verifique tu saldo con `get_credits` sin gastar consultas. Mantén las credenciales y los códigos de transferencia fuera del chat. Consulta la [guía completa](skills/uimami/README.md).
+[Conecta el MCP](setup.md) e inicia sesión en el navegador. Mantén las credenciales y los códigos de transferencia fuera del chat. Consulta la [guía completa](skills/uimami/README.md).
 
 ## Elige una tarea
 
