@@ -31,6 +31,8 @@ In other clients, name the task in a sentence such as “Use Uimami Enhance on m
 
 ## Keep your direction
 
+When the direction is open, UIMAMI shows app screens and asks whether to keep a restrained design based on those references or explore Styles. If you explore Styles, you see a preview before choosing what to apply. You can ask for more personality and keep your existing brand.
+
 Choose **Producto** for everyday tasks, **Apple fluido** for depth and direct manipulation, **Editorial** for reading or **Showcase** for a product story. Materials, motion and density can change independently. Search might use Producto while recipe details use Editorial. See a [two-surface example](examples/design-profile.md).
 
 When you approve saving a direction, your agent can reuse it in `.agents/design-profile.md` alongside your existing project decisions. Fresh Start can also write BRIEF.md and DESIGN.md. A critique stays read-only.

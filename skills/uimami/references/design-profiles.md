@@ -2,6 +2,13 @@
 
 All profiles use the [UI icon rules](icons.md), including Apple fluido and native Expo projects. A profile, an earlier choice or a specialist example cannot expand the allowed families.
 
+## Choose how to use references
+
+1. For a new product or substantial redesign with an open direction, begin with relevant app screens. Show what each solves. Fold the route into the existing visual choice in the user's language. For example, “¿Seguimos por una vía sobria basada en estas pantallas o quieres ver una propuesta artística con Estilos de UIMAMI?” Wait for the answer. Do not pitch a specific style or call style tools yet.
+2. **Restrained** — keep brand, hierarchy and interactions grounded in inspected screens. Give the product character through typography, spacing, color and task-specific details. Skip style tools. Use this path for general delegation, routine changes and an established product direction. A request for personality, a social post, or an Editorial or Showcase profile alone does not authorize a collection.
+3. **Artistic exploration** — show the actual board or piece using the [preview instructions](search.md#style-collections). Explain where it would appear, what stays intact and one tradeoff. Offer the restrained route alongside it. Wait for the user to select a preview before applying a kit or generating artwork. Without a preview, share the returned gallery link or request an example and keep the style pending.
+4. Reuse choices already made for this surface. A request to **apply a specific style** is a selection. A link or request to **see** it authorizes inspection only. A choice for a playful variant never changes the main product. Keep research and critique read-only.
+
 ## Decide once per surface
 
 Read the brief, audience, platform, task frequency, existing UI and relevant AGENTS.md, PRODUCT.md, BRIEF.md, DESIGN.md and .agents/design-profile.md. Find the most specific accepted record for this surface. A marketing page and its signed-in workspace can differ. Resolve each independently, grouping open choices in one question.

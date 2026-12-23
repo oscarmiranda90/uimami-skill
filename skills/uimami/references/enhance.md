@@ -10,7 +10,7 @@ Preserve working behavior, navigation, data, accessibility and the approved visu
 ## Decision Gates
 - Inspect the route or supplied screenshot and the nearest components, tokens, brief and DESIGN.md. If the target is genuinely unclear, ask for the screen or a screenshot.
 - Read [design profiles](design-profiles.md). Reuse the surface's direction without a new questionnaire. Check the task with Impeccable and apply Emil's interaction guidance to changed controls. Keep proposals read-only.
-- Use supplied references first. If no competing directions are needed, skip broad search. Otherwise compare two relevant solutions to the same user task when available.
+- Use supplied references first. If the redesign direction is open, follow the [route choice](design-profiles.md#choose-how-to-use-references) before exploring Styles. Keep the original brand on the restrained route. If no competing directions are needed, skip broad search. Otherwise compare two relevant solutions to the same user task when available.
 - If the only input is a screenshot without an editable target, provide a concrete implementation plan for that screen.
 
 ## Execution Steps
