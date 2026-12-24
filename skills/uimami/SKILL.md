@@ -4,7 +4,7 @@ description: "Trigger: UIMAMI mobile UI reference MCP for Claude Code, Codex and
 license: Proprietary
 metadata:
   author: Uimami
-  version: "3.5"
+  version: "3.6"
 ---
 
 ## Mobile UI references
@@ -31,7 +31,7 @@ Start with screen references. For an open redesign or new direction, show the re
 One skill handles all three commands. After `/uimami` (Claude Code) or `$uimami` (Codex), read the first argument as the command and the rest as the task. Accept natural language. Without a task offer the three commands.
 
 - `freshstart` → [Fresh Start](references/freshstart.md), including existing projects.
-- `enhance` → [Enhance](references/enhance.md), preserving the product.
+- `enhance` → [Enhance](references/enhance.md). Preserve the product and check the same task before and after the change.
 - `roast` → [Roast](references/roast.md), strictly read-only.
 
 Follow an explicit command first. Otherwise use the first matching route. Preserve supplied references and read-only limits. Load only relevant guidance. Never invoke another skill for these commands.
